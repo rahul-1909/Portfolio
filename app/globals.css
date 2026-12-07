@@ -1,141 +1,23 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-@font-face {
-  font-family: 'Suisse Intl';
-  src: url('/fonts/suisseintl-book.d496da6e.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Suisse Intl';
-  src: url('/fonts/suisseintl-book.d496da6e.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Suisse Intl';
-  src: url('/fonts/suisseintl-book.d496da6e.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Suisse Intl';
-  src: url('/fonts/suisseintl-book.d496da6e.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-:root {
-  --color-black: #0a0a0a;
-  --color-light-black: #1a1a1a;
-  --color-grey: #9f9f9f;
-  --color-light-grey: #f6f6f6;
-  --color-white: #ffffff;
-  --perspective-normal: 500px;
-  --tracking-tight: -0.025em;
-  --font-size-h1: 3.2rem;
-  --font-size-h2: 2.4rem;
-  --font-size-h3: 1.6rem;
-  --font-size-h4: 1.4rem;
-}
-
-html {
-  font-family: 'Suisse Intl', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background-color: var(--color-light-grey);
-  color: var(--color-light-black);
-  scrollbar-width: none;
-  font-size: clamp(8px, 0.694445vw, 12px);
-}
-
-@media (max-width: 768px) {
-  html {
-    font-size: clamp(8px, 2.66667vw, 12px);
-  }
-}
-
-body {
-  margin: 0;
-  padding: 0;
-  font-family: 'Suisse Intl', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  background-color: var(--color-light-grey);
-  color: var(--color-light-black);
-  line-height: 1;
-  min-height: 100vh;
-  overflow-x: hidden;
-  user-select: none;
-  -webkit-user-select: none;
-}
-
-/* Hide scrollbars */
-::-webkit-scrollbar {
-  display: none;
-}
-.scrollbar-none::-webkit-scrollbar {
-  display: none;
-}
-.scrollbar-none {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-/* 3D and utility classes */
-.perspective-normal {
-  perspective: 1500px;
-}
-
-.transform-3d {
-  transform-style: preserve-3d;
-}
-
-/* Grid overlay */
-#grid {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 999999;
-  padding: 0 1.6rem;
-}
-
-#grid_wrapper {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 1.6rem;
-  height: 100%;
-}
-
-#grid_wrapper > div {
-  background: rgba(255, 0, 0, 0.2);
-  height: 100%;
-}
-
-.social-button {
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-/* Responsive Section Card Stack Spacing: Generous mobile header & dock clearance, symmetrical desktop gaps */
-.section-card-stack {
-  padding-top: 13rem;
-  padding-bottom: 12rem;
-  touch-action: pan-y;
-  -webkit-overflow-scrolling: touch;
-}
-
-@media (min-width: 768px) {
-  .section-card-stack {
-    padding-top: var(--stack-pt-desktop, clamp(6rem, 10vh, 12rem));
-    padding-bottom: 0;
-  }
-}
+@font-face{font-family:'Suisse';src:url(/fonts/suisseintl-book.d496da6e.woff2) format('woff2');font-weight:400 700;font-display:swap}
+body{margin:0;background:#0e0e0e}
+*{scrollbar-width:thin;scrollbar-color:#8886 transparent}
+.dark{color-scheme:dark;--bg:#0e0e0e;--card:#171717;--ink:#f2f2f2;--soft:#b4b4b4;--mid:#8e8e8e;--faint:#4a4a4a;--grey:#848484;--line:#2a2a2a;--chip:#242424}
+a{color:var(--ink,#111)}a:hover{color:var(--soft,#555)}
+button{font-family:inherit;cursor:pointer;color:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.row{color:var(--mid)}.row:hover,.on{color:var(--ink)}.off{color:var(--faint)}
+.mono{filter:grayscale(1);transition:filter .25s}.mono:hover{filter:none}
+.shell{display:flex;height:100vh;min-height:620px;overflow:hidden}
+.left{width:48%;box-sizing:border-box;padding:20px 24px 24px 2.4%;display:flex;flex-direction:column;min-height:0}
+.right{flex:1;box-sizing:border-box;padding:20px 1.6% 16px 0;display:flex;flex-direction:column;gap:12px;min-width:0;min-height:0}
+.list{flex:1;min-height:0;overflow-y:auto;scrollbar-width:none;display:flex;flex-direction:column;align-items:flex-start;padding:2vh 0;justify-content:space-between;font-size:clamp(28px,8.6vw,52px)}
+.clocks{display:flex;flex-wrap:wrap;gap:12px 28px}
+@media (max-width:900px){.shell{flex-direction:column;height:auto;overflow:visible}.left,.right{width:100%;padding:16px 5%}.list{overflow:visible}.right{display:contents}.nav{order:-1;padding:8px 5% 0;justify-content:flex-start!important}#panel{order:2;margin:8px 4% 24px;min-height:640px!important}.dock{order:3;position:sticky;bottom:8px;margin:0 4% 8px;z-index:5}#panel:has(.rest){min-height:0!important}}
+.sq{width:46px;height:46px;border:none;border-radius:13px;background:var(--chip);color:var(--ink);display:flex;align-items:center;justify-content:center;transition:transform .3s}
+.sq:hover{transform:scale(1.06)}
+@keyframes slidein{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
+@keyframes slidein2{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
+@keyframes ring{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.75);opacity:0}}
+@keyframes bob{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
