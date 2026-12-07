@@ -278,7 +278,7 @@ export default function AboutPage() {
         >
           <p>
             <span className="font-bold text-light-black">Software Engineer & AI Developer</span>
-            <span className="font-medium text-grey">, building autonomous agent workflows, corrective RAG engines and high-performance microservices.</span>
+            <span className="font-medium text-grey">, building RAG pipelines, AI agent workflows and full-stack applications.</span>
           </p>
           <p>
             <span className="font-medium text-grey">Driven by the intersection of </span>
@@ -296,26 +296,26 @@ export default function AboutPage() {
           transition={{ duration: 0.65, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
           className="flex flex-col gap-[1.6rem] mb-[7.4rem]"
         >
-          <p className="text-[1.4rem] font-normal text-light-black/80">Recognitions & Milestones:</p>
+          <p className="text-[1.4rem] font-normal text-light-black/80">Highlights:</p>
           <ul className="flex flex-col gap-[0.4rem] text-[2.4rem] max-phone:text-[1.8rem] leading-[1.24]">
             <li className="whitespace-nowrap">
-              <span className="text-light-black">Industry Certifications</span>
-              <span className="text-grey font-normal"> (6)</span>
+              <span className="text-light-black">Certifications</span>
+              <span className="text-grey font-normal"> (7)</span>
             </li>
             <li className="whitespace-nowrap">
-              <span className="text-light-black">Open-Source Projects</span>
-              <span className="text-grey font-normal"> (22+)</span>
+              <span className="text-light-black">Public Repositories</span>
+              <span className="text-grey font-normal"> (20+)</span>
             </li>
             <li className="whitespace-nowrap">
-              <span className="text-light-black">Featured Architectures</span>
-              <span className="text-grey font-normal"> (6)</span>
+              <span className="text-light-black">Featured Projects</span>
+              <span className="text-grey font-normal"> (9)</span>
             </li>
             <li className="whitespace-nowrap">
-              <span className="text-light-black">Verified Tech Stacks</span>
-              <span className="text-grey font-normal"> (37)</span>
+              <span className="text-light-black">Technical Skills</span>
+              <span className="text-grey font-normal"> (23)</span>
             </li>
             <li className="whitespace-nowrap">
-              <span className="text-light-black">Virtusa Enterprise Mandate</span>
+              <span className="text-light-black">Internship at Virtusa</span>
               <span className="text-grey font-normal"> (1)</span>
             </li>
           </ul>
