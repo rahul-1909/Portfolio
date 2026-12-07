@@ -17,7 +17,7 @@ const S = (css) => Object.fromEntries(css.split(';').filter((d) => d.includes(':
 export default class Portfolio extends React.Component {
   constructor(props) {
     super(props);
-    this.state = { noMic: false, typing: false, matching: false, job: '', zoom: '', hearing: false, caption: '', mood: 'idle', voice: true, all: false, toast: false, intro: 'shown', section: '', tab: 'All', bot: false, draft: '', now: Date.now() };
+    this.state = { noMic: false, typing: false, matching: false, job: '', zoom: '', hearing: false, caption: '', mood: 'idle', voice: true, all: false, toast: false, intro: 'shown', section: '', tab: 'All', bot: false, draft: '', now: 0 };
     this.timers = [];
     this.orbEls = {};
     const orb = (key) => (el) => { if (this[key]) { this[key](); this[key] = null; } this.orbEls[key] = el; if (el) this[key] = startOrb(el); };
@@ -44,6 +44,7 @@ export default class Portfolio extends React.Component {
     };
   }
   componentDidMount() {
+    this.setState({ now: Date.now() });
     this.clock = setInterval(() => this.setState({ now: Date.now() }), 1000);
     const id = window.location.hash.slice(1);
     if (id === 'about' || SECTIONS.some((s) => s.id === id)) this.setState({ intro: 'gone', section: id });
@@ -93,7 +94,7 @@ export default class Portfolio extends React.Component {
     }, 33);
   }
   micAllowed() {
-    if (!(window.SpeechRecognition || window.webkitSpeechRecognition)) return false;
+    if (typeof window === 'undefined' || !(window.SpeechRecognition || window.webkitSpeechRecognition)) return false;
     try { const p = document.permissionsPolicy || document.featurePolicy; return p ? p.allowsFeature('microphone') : true; } catch (e) { return true; }
   }
   askByTyping() {
@@ -162,6 +163,7 @@ export default class Portfolio extends React.Component {
   }
   clock4() {
     return [['India', 'Asia/Kolkata'], ['London', 'Europe/London'], ['New York', 'America/New_York'], ['San Francisco', 'America/Los_Angeles']].map((c) => {
+      if (!this.state.now) return { city: c[0], label: c[0] + ' time', h: 0, m: 0, s: 0 };
       const parts = {};
       new Intl.DateTimeFormat('en-GB', { timeZone: c[1], hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' }).formatToParts(new Date(this.state.now)).forEach((p) => { parts[p.type] = p.value; });
       const h = Number(parts.hour), m = Number(parts.minute), s = Number(parts.second);
