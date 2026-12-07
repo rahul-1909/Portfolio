@@ -75,6 +75,16 @@ const projectThemes = [
     highlights: ['Stateless MCP', 'UPI QR Invoices', 'Overdue Reminders', 'Row-Level Security'],
   },
   {
+    gradient: 'from-[#1c1508] via-[#130e05] to-[#0a0702]',
+    accentColor: '#eab308',
+    accentBg: 'rgba(234, 179, 8, 0.12)',
+    accentBorder: 'rgba(234, 179, 8, 0.25)',
+    category: 'BILL SPLITTING',
+    status: 'LIVE APP',
+    metric: 'Cloudflare Workers · D1',
+    highlights: ['Whole-Cent Splits', 'Idempotent Payments', 'Atomic Updates', 'Batched Writes'],
+  },
+  {
     gradient: 'from-[#061c1a] via-[#041211] to-[#020908]',
     accentColor: '#10b981',
     accentBg: 'rgba(16, 185, 129, 0.12)',
