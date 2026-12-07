@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: 'Rahul Teja',
     images: [
       {
-        url: '/og-image.png?v=3',
+        url: '/og-image.png?v=4',
         width: 1200,
         height: 630,
         alt: 'Rahul Teja - Software Engineer Portfolio',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: 'Rahul Teja - Software Engineer',
     description:
       'Portfolio of Rahul Teja, Software Engineer. Selected projects, professional experience, technical skills, and certifications.',
-    images: ['/og-image.png?v=3'],
+    images: ['/og-image.png?v=4'],
   },
   icons: {
     icon: [
