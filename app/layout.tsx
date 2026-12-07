@@ -1,17 +1,16 @@
 import type { Metadata } from 'next';
 import './globals.css';
-import { Header } from '@/components/Header/Header';
 import { GridOverlay } from '@/components/GridOverlay';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.nrahulteja.me'),
-  title: 'Rahul Teja - AI Engineer',
+  title: 'Rahul Teja - Software Engineer',
   description:
-    'Portfolio of Rahul Teja, AI Engineer. Selected projects, professional experience, technical skills, and certifications.',
+    'Portfolio of Rahul Teja, Software Engineer. Selected projects, professional experience, technical skills, and certifications.',
   openGraph: {
-    title: 'Rahul Teja - AI Engineer',
+    title: 'Rahul Teja - Software Engineer',
     description:
-      'Portfolio of Rahul Teja, AI Engineer. Selected projects, professional experience, technical skills, and certifications.',
+      'Portfolio of Rahul Teja, Software Engineer. Selected projects, professional experience, technical skills, and certifications.',
     url: 'https://www.nrahulteja.me',
     siteName: 'Rahul Teja',
     images: [
@@ -19,7 +18,7 @@ export const metadata: Metadata = {
         url: '/og-image.png?v=3',
         width: 1200,
         height: 630,
-        alt: 'Rahul Teja - AI Engineer Portfolio',
+        alt: 'Rahul Teja - Software Engineer Portfolio',
       },
     ],
     locale: 'en_US',
@@ -27,9 +26,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Rahul Teja - AI Engineer',
+    title: 'Rahul Teja - Software Engineer',
     description:
-      'Portfolio of Rahul Teja, AI Engineer. Selected projects, professional experience, technical skills, and certifications.',
+      'Portfolio of Rahul Teja, Software Engineer. Selected projects, professional experience, technical skills, and certifications.',
     images: ['/og-image.png?v=3'],
   },
   icons: {
@@ -62,7 +61,6 @@ export default function RootLayout({
         />
       </head>
       <body className="font-sans bg-light-grey text-light-black antialiased selection:bg-black selection:text-white">
-        <Header />
         <main className="w-full min-h-screen relative overflow-hidden">
           {children}
         </main>
