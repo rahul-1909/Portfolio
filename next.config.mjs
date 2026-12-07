@@ -7,6 +7,14 @@ const __dirname = path.dirname(__filename);
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: false,
+  // The site is now one page, so old links point to the matching part of it.
+  async redirects() {
+    return [
+      { source: '/about', destination: '/', permanent: false },
+      { source: '/section/:id', destination: '/#:id', permanent: false },
+      { source: '/project/:id', destination: '/#:id', permanent: false },
+    ];
+  },
   webpack: (config) => {
     config.resolve.alias = {
       ...config.resolve.alias,
