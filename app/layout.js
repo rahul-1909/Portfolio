@@ -9,7 +9,6 @@ export const metadata = {
   description,
   openGraph: { title, description, url: 'https://www.nrahulteja.me', siteName: 'Rahul Teja', type: 'website' },
   twitter: { card: 'summary_large_image', title, description },
-  icons: { icon: [{ url: '/favicon.svg?v=2', type: 'image/svg+xml' }, { url: '/favicon-32x32.png?v=2', sizes: '32x32' }], shortcut: '/favicon.ico?v=2', apple: '/apple-touch-icon.png?v=2' },
 };
 
 export const viewport = { themeColor: '#0e0e0e' };
