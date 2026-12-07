@@ -50,18 +50,18 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
                     Virtusa
                   </h3>
                   <span className="text-[1.2rem] font-mono uppercase tracking-wider text-black/50 block mt-[0.5rem]">
-                    ENTERPRISE SOFTWARE · BACKEND & DISTRIBUTED SYSTEMS
+                    SOFTWARE INTERNSHIP · FULL-STACK
                   </span>
                 </div>
               </div>
               <h4 className="text-[2.2rem] max-phone:text-[1.8rem] font-semibold text-black/85 tracking-tight mt-[1.2rem]">
-                Software Developer Intern
+                Software Intern
               </h4>
             </div>
 
             {/* Narrative Overview */}
             <p className="text-[1.6rem] max-phone:text-[1.4rem] leading-[1.65] text-black/75 mb-[2.2rem] font-normal">
-              Contributed to core backend architecture and enterprise application services at Virtusa as a Software Developer Intern. Engineered high-throughput RESTful APIs, optimized mission-critical relational database workflows, and integrated production-ready automated systems adhering to clean domain-driven patterns and strict data contracts.
+              Software Intern at Virtusa, building full-stack features for a digital loan management web application assigned by senior engineers, in an agile team.
             </p>
 
             {/* 3 Core Architectural Pillars */}
@@ -72,10 +72,10 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
                 </span>
                 <div>
                   <h5 className="text-[1.45rem] font-semibold text-black tracking-tight leading-snug">
-                    High-Reliability Backend Systems
+                    Backend
                   </h5>
                   <p className="text-[1.35rem] text-black/65 leading-relaxed mt-[0.3rem]">
-                    Engineered resilient microservices and RESTful API data contracts with strict type validation, OpenAPI specs, and zero-defect error boundaries.
+                    Built features with Spring Boot, Maven and REST APIs.
                   </p>
                 </div>
               </div>
@@ -86,10 +86,10 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
                 </span>
                 <div>
                   <h5 className="text-[1.45rem] font-semibold text-black tracking-tight leading-snug">
-                    Data Tier & Query Optimization
+                    Frontend
                   </h5>
                   <p className="text-[1.35rem] text-black/65 leading-relaxed mt-[0.3rem]">
-                    Optimized PostgreSQL schemas, eliminated slow query execution paths, indexed key transaction tables, and maintained strict ACID integrity.
+                    Built the matching screens and flows in Angular.
                   </p>
                 </div>
               </div>
@@ -100,10 +100,10 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
                 </span>
                 <div>
                   <h5 className="text-[1.45rem] font-semibold text-black tracking-tight leading-snug">
-                    Applied AI & Workflow Automation
+                    Delivery
                   </h5>
                   <p className="text-[1.35rem] text-black/65 leading-relaxed mt-[0.3rem]">
-                    Leveraged LLM workflows, LangChain, and RAG retrieval pipelines to automate analytical pipelines and enhance enterprise developer operations.
+                    Integrated APIs and fixed bugs to support sprint delivery.
                   </p>
                 </div>
               </div>
@@ -141,7 +141,7 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
               <div className="flex items-center gap-[1rem]">
                 <span className="w-[0.9rem] h-[0.9rem] rounded-full bg-emerald-500 animate-pulse shrink-0" />
                 <span className="text-[1.2rem] font-mono font-bold tracking-widest text-black/60 uppercase">
-                  TECHNICAL SCOPE · PRODUCTION IMPACT
+                  INTERNSHIP SCOPE
                 </span>
               </div>
               <span className="text-[1.3rem] font-mono text-black/50 font-medium">
@@ -158,37 +158,25 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
                     Virtusa
                   </h3>
                   <span className="text-[1.2rem] font-mono uppercase tracking-wider text-black/50 block mt-[0.5rem]">
-                    SYSTEMS & PRODUCTION ENGINEERING
+                    FULL-STACK DEVELOPMENT
                   </span>
                 </div>
               </div>
               <h4 className="text-[2.2rem] max-phone:text-[1.8rem] font-semibold text-black/85 tracking-tight mt-[1.2rem]">
-                Core Engineering Responsibilities
+                Responsibilities
               </h4>
             </div>
 
-            {/* 5 Numbered Responsibilities */}
+            {/* Numbered Responsibilities */}
             <div className="space-y-[1.4rem] mt-[1.8rem]">
               {[
                 {
                   num: '01',
-                  text: 'Engineered backend application services and API endpoints adhering to modern software design patterns, clean architecture, and strict data contracts.',
+                  text: 'Built full-stack features for a digital loan management web application, a project assigned by senior engineers, using Spring Boot, Maven, REST APIs and Angular.',
                 },
                 {
                   num: '02',
-                  text: 'Collaborated on database interactions, writing efficient SQL queries, optimizing schema constraints, indexing, and managing migrations to eliminate execution bottlenecks.',
-                },
-                {
-                  num: '03',
-                  text: 'Assisted in full-stack feature development and API consumption, ensuring seamless state management, low latency, and responsive client interactions.',
-                },
-                {
-                  num: '04',
-                  text: 'Integrated CI/CD automated testing workflows and Dockerized local development environments for predictable builds and zero-downtime staging.',
-                },
-                {
-                  num: '05',
-                  text: 'Participated in active debugging, structured peer code reviews, defect triaging, and system performance profiling to maintain 99.9% software reliability.',
+                  text: 'Integrated APIs, fixed bugs and improved workflows to support sprint delivery in an agile team.',
                 },
               ].map((item) => (
                 <div key={item.num} className="flex items-start gap-[1.4rem]">
@@ -211,7 +199,7 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
                 onClick={() => onSelectTab(2)}
                 className="hover:text-black transition-colors flex items-center gap-[0.4rem] cursor-pointer"
               >
-                <span>Verified Stack</span>
+                <span>Tech Stack</span>
                 <span>↓</span>
               </button>
             )}
@@ -219,7 +207,7 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
         </div>
       </motion.div>
 
-      {/* CARD 03: Verified Production Stack */}
+      {/* CARD 03: Tech Stack */}
       <motion.div
         id="virtusa-card-2"
         initial={{ opacity: 0, y: 30 }}
@@ -234,7 +222,7 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
               <div className="flex items-center gap-[1rem]">
                 <span className="w-[0.9rem] h-[0.9rem] rounded-full bg-emerald-500 animate-pulse shrink-0" />
                 <span className="text-[1.2rem] font-mono font-bold tracking-widest text-black/60 uppercase">
-                  PRODUCTION TECHNOLOGIES · VERIFIED STACK
+                  TECHNOLOGIES USED
                 </span>
               </div>
               <span className="text-[1.3rem] font-mono text-black/50 font-medium">
@@ -251,12 +239,12 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
                     Virtusa
                   </h3>
                   <span className="text-[1.2rem] font-mono uppercase tracking-wider text-black/50 block mt-[0.5rem]">
-                    CORE COMPETENCIES & TOOLING
+                    TOOLING
                   </span>
                 </div>
               </div>
               <h4 className="text-[2.2rem] max-phone:text-[1.8rem] font-semibold text-black/85 tracking-tight mt-[1.2rem]">
-                Verified Production Stack
+                Tech Stack
               </h4>
             </div>
 
@@ -265,10 +253,10 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
               {/* Group 1: Backend & Core Architecture */}
               <div>
                 <span className="text-[1.15rem] font-mono font-bold uppercase tracking-wider text-black/40 block mb-[0.7rem]">
-                  Backend & Systems Architecture
+                  Backend
                 </span>
                 <div className="flex flex-wrap gap-[0.7rem]">
-                  {['Python', 'TypeScript', 'Java', 'FastAPI', 'RESTful APIs', 'Microservices', 'Data Contracts', 'Clean Architecture'].map(
+                  {['Java', 'Spring Boot', 'Maven', 'REST APIs'].map(
                     (tech) => (
                       <span
                         key={tech}
@@ -284,10 +272,10 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
               {/* Group 2: Databases & Data Tier */}
               <div>
                 <span className="text-[1.15rem] font-mono font-bold uppercase tracking-wider text-black/40 block mb-[0.7rem]">
-                  Databases & Query Optimization
+                  Frontend
                 </span>
                 <div className="flex flex-wrap gap-[0.7rem]">
-                  {['PostgreSQL', 'MySQL', 'Relational Schemas', 'SQL Query Optimization', 'Database Migrations', 'ACID Transactions'].map(
+                  {['Angular'].map(
                     (tech) => (
                       <span
                         key={tech}
@@ -303,10 +291,10 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
               {/* Group 3: AI & Intelligent Systems */}
               <div>
                 <span className="text-[1.15rem] font-mono font-bold uppercase tracking-wider text-black/40 block mb-[0.7rem]">
-                  AI & Intelligent Automation
+                  Practices
                 </span>
                 <div className="flex flex-wrap gap-[0.7rem]">
-                  {['LLM Integration', 'LangChain', 'RAG Retrieval', 'Vector Search', 'AI Automation Pipelines'].map(
+                  {['Agile', 'API Integration', 'Debugging'].map(
                     (tech) => (
                       <span
                         key={tech}
@@ -319,24 +307,6 @@ export const VirtusaDescriptionCards: React.FC<VirtusaDescriptionCardsProps> = (
                 </div>
               </div>
 
-              {/* Group 4: DevOps & Quality */}
-              <div>
-                <span className="text-[1.15rem] font-mono font-bold uppercase tracking-wider text-black/40 block mb-[0.7rem]">
-                  DevOps, Tooling & Testing
-                </span>
-                <div className="flex flex-wrap gap-[0.7rem]">
-                  {['Docker', 'Git / GitHub', 'CI/CD Pipelines', 'Linux', 'Unit Testing', 'Postman'].map(
-                    (tech) => (
-                      <span
-                        key={tech}
-                        className="text-[1.25rem] font-mono bg-white text-black/85 px-[1.3rem] py-[0.5rem] rounded-full border border-black/[0.08] shadow-[0_1px_2px_rgba(0,0,0,0.03)] font-medium"
-                      >
-                        {tech}
-                      </span>
-                    )
-                  )}
-                </div>
-              </div>
             </div>
           </div>
 
