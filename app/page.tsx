@@ -1,5 +1,3 @@
-import { existsSync } from 'fs';
-import path from 'path';
 import Image from 'next/image';
 import { projects } from '@/data/portfolioData';
 import { SkillsAppGrid } from '@/components/Skills/SkillsAppGrid';
@@ -19,7 +17,7 @@ const link = 'underline underline-offset-4 decoration-black/25 hover:decoration-
 
 function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
   return (
-    <section id={id} className="mt-[72px] scroll-mt-[32px]">
+    <section id={id} className="mb-[72px] scroll-mt-[32px]">
       <h2 className="m-0 pb-[12px] border-b border-black/15 text-[15px] font-normal text-[#6b6b6b]">
         {title}
       </h2>
@@ -29,29 +27,22 @@ function Section({ id, title, children }: { id: string; title: string; children:
 }
 
 export default function HomePage() {
-  // The resume link appears once public/resume.pdf is in the repository.
-  const hasResume = existsSync(path.join(process.cwd(), 'public', 'resume.pdf'));
   const work = sectionsOf('experience')[0];
   const all = sectionsOf('projects');
   const certificates = sectionsOf('certifications');
 
   return (
-    <div className="max-w-[640px] mx-auto px-[24px] pt-[72px] pb-[64px] select-text text-[16px] leading-[1.6]">
-      <header>
-        <h1 className="m-0 text-[32px] font-normal tracking-tight leading-[1.15]">
+    <div className="max-w-[640px] mx-auto px-[24px] pb-[64px] select-text text-[16px] leading-[1.6]">
+      <header className="min-h-[100svh] flex flex-col justify-center">
+        <h1 className="m-0 text-[44px] sm:text-[68px] font-normal tracking-tight leading-[1.12]">
           Rahul Teja
           <span className="block text-[#8a8a8a]">Software Engineer</span>
         </h1>
-        <p className="mt-[20px] mb-0 text-[17px]">
+        <p className="mt-[28px] mb-0 text-[18px] sm:text-[22px] text-[#444]">
           I build backends and AI applications with Java, Python and TypeScript. Open to full-time
           software and AI engineering roles.
         </p>
-        <nav aria-label="Contact" className="mt-[20px] flex flex-wrap gap-x-[24px] gap-y-[8px]">
-          {hasResume && (
-            <a className={link} href="/resume.pdf" target="_blank" rel="noopener">
-              Resume
-            </a>
-          )}
+        <nav aria-label="Contact" className="mt-[32px] flex flex-wrap gap-x-[24px] gap-y-[8px]">
           <a className={link} href="https://github.com/rahul-1909" target="_blank" rel="noopener noreferrer">
             GitHub
           </a>
