@@ -1,26 +1,10 @@
-# Rahul Teja - Portfolio
+# Rahul Teja, Software Engineer
 
-Personal portfolio showcasing AI engineering, autonomous agent systems, full-stack architectures and production projects.
+My portfolio, live at https://www.nrahulteja.me
 
-## 🌐 Live Website
-[https://www.nrahulteja.me/](https://www.nrahulteja.me/)
+Built with Next.js and React: a section list with live city clocks, project cards, certificates and a voice assistant with an animated WebGL orb.
 
-## 🚀 Tech Stack
-- **Framework**: Next.js 14 (App Router)
-- **UI / Styling**: React 18, Tailwind CSS, Framer Motion
-- **3D Graphics**: Three.js, GLTFLoader
-- **Language**: TypeScript
-
-## 🛠️ Local Development
 ```bash
 npm install
 npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser.
-
-## 📦 Production Build
-```bash
-npm run build
-npm run start
 ```
