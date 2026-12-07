@@ -12,9 +12,8 @@ interface ProjectCardViewProps {
   onToggleInfo?: () => void;
 }
 
-// Distinct bespoke theme styles for each of the 6 projects
+// Theme per project, in the same order as portfolioData. Last entry is the repositories card.
 const projectThemes = [
-  // 0: NexusAI - Amber / Obsidian
   {
     gradient: 'from-[#1a140d] via-[#120e09] to-[#0a0805]',
     accentColor: '#f59e0b',
@@ -22,74 +21,98 @@ const projectThemes = [
     accentBorder: 'rgba(245, 158, 11, 0.25)',
     category: 'CORRECTIVE RAG · MULTI-AGENT',
     status: 'LIVE DEMO',
-    metric: 'Groq LPU · <180ms Latency',
-    highlights: ['Dynamic DAG Workflows', 'Qdrant Hybrid Search', 'Grading Agents', 'Hallucination Self-Correction'],
+    metric: 'LangGraph · Qdrant · Groq',
+    highlights: ['Query Routing', 'Relevance Grading', 'Query Rewriting', 'Groundedness Check'],
   },
-  // 1: Faultline Simulator - Cyan / Slate
   {
     gradient: 'from-[#0b1424] via-[#080d19] to-[#04070e]',
     accentColor: '#38bdf8',
     accentBg: 'rgba(56, 189, 248, 0.12)',
     accentBorder: 'rgba(56, 189, 248, 0.25)',
-    category: 'CHAOS & DISTRIBUTED SYSTEMS',
+    category: 'DISTRIBUTED SYSTEMS SIMULATOR',
     status: 'LIVE SIMULATOR',
-    metric: 'C++17 / Go Core · Real-time Kafka',
-    highlights: ['Network Partitions', 'Raft Consensus Failover', 'Split-Brain Simulation', 'Latency Spike Injection'],
+    metric: 'C++17 Engine · Go Orchestrator',
+    highlights: ['Seeded Replays', 'Network Partitions', 'Retry Storms', 'Prometheus Metrics'],
   },
-  // 2: QueryAI - Emerald / Navy
-  {
-    gradient: 'from-[#061c1a] via-[#041211] to-[#020908]',
-    accentColor: '#10b981',
-    accentBg: 'rgba(16, 185, 129, 0.12)',
-    accentBorder: 'rgba(16, 185, 129, 0.25)',
-    category: 'VOICE ANALYTICS · TEXT-TO-SQL',
-    status: 'STREAMLIT LIVE',
-    metric: 'Groq Whisper Dictation · MySQL',
-    highlights: ['Voice-to-SQL Translation', 'Schema Graph Traversal', 'Auto Plotly Visualizations', 'SQL Injection Sandbox'],
-  },
-  // 3: ConvoLens AI - Violet / Indigo
-  {
-    gradient: 'from-[#150c26] via-[#0d071a] to-[#06030c]',
-    accentColor: '#a855f7',
-    accentBg: 'rgba(168, 85, 247, 0.12)',
-    accentBorder: 'rgba(168, 85, 247, 0.25)',
-    category: 'AI OBSERVABILITY & QA',
-    status: 'VERCEL LIVE',
-    metric: 'HDBSCAN · LLM-as-a-Judge',
-    highlights: ['Multi-Rubric Evaluation', 'Unsupervised Failure Clusters', 'Automated Root Cause (RCA)', 'FastAPI Async Pipeline'],
-  },
-  // 4: Radar-AI - Cobalt / Blue
-  {
-    gradient: 'from-[#0b162c] via-[#070e1c] to-[#040810]',
-    accentColor: '#60a5fa',
-    accentBg: 'rgba(96, 165, 250, 0.12)',
-    accentBorder: 'rgba(96, 165, 250, 0.25)',
-    category: 'AUTONOMOUS QA PLATFORM',
-    status: 'OPEN SOURCE',
-    metric: 'Next.js 16 · Selenium Chromium',
-    highlights: ['Autonomous Test Synthesis', 'Self-Healing Selectors', 'Parallel Newman API Runner', 'Predictive Release Risk'],
-  },
-  // 5: Star Finance - Gold / Onyx
   {
     gradient: 'from-[#1c1508] via-[#130e05] to-[#0a0702]',
     accentColor: '#eab308',
     accentBg: 'rgba(234, 179, 8, 0.12)',
     accentBorder: 'rgba(234, 179, 8, 0.25)',
-    category: 'ENTERPRISE FINTECH',
-    status: 'ENTERPRISE SUITE',
-    metric: 'Java 17 · Spring Boot 3.5 · Angular 20',
-    highlights: ['Live Bullion Appraisals', 'Automated LTV Schedules', 'Multi-Factor Cashier RBAC', 'Immutable Audit Trails'],
+    category: 'FULL-STACK LENDING APP',
+    status: 'OPEN SOURCE',
+    metric: 'Java 17 · Spring Boot · Angular',
+    highlights: ['27 REST Endpoints', 'JWT with 3 Roles', '7-Table Schema', '42 JUnit Tests'],
   },
-  // 6: Explore All Repositories - Obsidian Purple / Neon Violet
+  {
+    gradient: 'from-[#150c26] via-[#0d071a] to-[#06030c]',
+    accentColor: '#a855f7',
+    accentBg: 'rgba(168, 85, 247, 0.12)',
+    accentBorder: 'rgba(168, 85, 247, 0.25)',
+    category: 'AI AGENT TESTING',
+    status: 'LIVE DEMO',
+    metric: 'pytest · 85% Coverage Gate',
+    highlights: ['Regression Tests', 'Release Gate', 'PII Masking', 'Persona Simulator'],
+  },
+  {
+    gradient: 'from-[#061c1a] via-[#041211] to-[#020908]',
+    accentColor: '#10b981',
+    accentBg: 'rgba(16, 185, 129, 0.12)',
+    accentBorder: 'rgba(16, 185, 129, 0.25)',
+    category: 'RAG BENCHMARKS',
+    status: 'OPEN SOURCE',
+    metric: '59% Fewer Prompt Tokens',
+    highlights: ['Citation Checks', 'Early Refusal', 'Latency Tracing', 'Load Tests'],
+  },
+  {
+    gradient: 'from-[#0b162c] via-[#070e1c] to-[#040810]',
+    accentColor: '#60a5fa',
+    accentBg: 'rgba(96, 165, 250, 0.12)',
+    accentBorder: 'rgba(96, 165, 250, 0.25)',
+    category: 'MCP · INVOICING',
+    status: 'LIVE APP',
+    metric: '7 MCP Tools · Supabase RLS',
+    highlights: ['Stateless MCP', 'UPI QR Invoices', 'Overdue Reminders', 'Row-Level Security'],
+  },
+  {
+    gradient: 'from-[#061c1a] via-[#041211] to-[#020908]',
+    accentColor: '#10b981',
+    accentBg: 'rgba(16, 185, 129, 0.12)',
+    accentBorder: 'rgba(16, 185, 129, 0.25)',
+    category: 'VOICE · TEXT-TO-SQL',
+    status: 'STREAMLIT LIVE',
+    metric: 'Groq Whisper · MySQL',
+    highlights: ['Voice to SQL', 'Schema Aware', 'Plotly Charts', 'CSV Upload'],
+  },
+  {
+    gradient: 'from-[#150c26] via-[#0d071a] to-[#06030c]',
+    accentColor: '#a855f7',
+    accentBg: 'rgba(168, 85, 247, 0.12)',
+    accentBorder: 'rgba(168, 85, 247, 0.25)',
+    category: 'AI AGENT QA',
+    status: 'VERCEL LIVE',
+    metric: 'HDBSCAN · LLM Judge',
+    highlights: ['Rule Detectors', 'PII Masking', 'Root Cause Layers', 'Failure Clusters'],
+  },
+  {
+    gradient: 'from-[#0b162c] via-[#070e1c] to-[#040810]',
+    accentColor: '#60a5fa',
+    accentBg: 'rgba(96, 165, 250, 0.12)',
+    accentBorder: 'rgba(96, 165, 250, 0.25)',
+    category: 'RELEASE QUALITY',
+    status: 'OPEN SOURCE',
+    metric: 'Next.js 16 · Selenium',
+    highlights: ['Route Crawler', 'Newman API Checks', 'Security Audit', 'Risk Score'],
+  },
   {
     gradient: 'from-[#140e2b] via-[#0d091d] to-[#07050f]',
     accentColor: '#a855f7',
     accentBg: 'rgba(168, 85, 247, 0.15)',
     accentBorder: 'rgba(168, 85, 247, 0.35)',
-    category: 'GITHUB ECOSYSTEM · 22+ REPOS',
+    category: 'GITHUB · 20+ REPOS',
     status: 'ACTIVE PROFILE',
-    metric: '22 Public Repositories · Active Contributions',
-    highlights: ['Multi-Agent AI & Corrective RAG', 'Distributed Consensus & Chaos', 'Enterprise Java Microservices', 'Autonomous Test & QA Platforms'],
+    metric: 'Public Repositories',
+    highlights: ['RAG and Agents', 'Systems', 'Full-Stack', 'Developer Tools'],
   },
 ];
 
@@ -105,7 +128,7 @@ export const ProjectCardView: React.FC<ProjectCardViewProps> = ({
     (section.repo_url && section.repo_url.includes('tab=repositories'));
 
   const theme = isExploreRepos
-    ? projectThemes[6]
+    ? projectThemes[projectThemes.length - 1]
     : projectThemes[index % projectThemes.length];
 
   const techList = section.tech ? section.tech.split('·').map((t) => t.trim()) : [];
