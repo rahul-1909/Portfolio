@@ -17,6 +17,9 @@ export const viewport = { themeColor: '#0e0e0e' };
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preload" href="/fonts/suisseintl-book.d496da6e.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+      </head>
       <body>{children}</body>
     </html>
   );
