@@ -110,7 +110,7 @@ const certThemes = [
     status: 'VERIFIED CREDENTIAL',
     metric: 'Credential: dsermfpyca5o',
     logoType: 'anthropic',
-    highlights: ['Claude 3.5 Architecture', 'Prompt Engineering Principles', 'Long-Context Optimization', 'Tool Use & Function Calling'],
+    highlights: ['Claude Capabilities', 'Prompt Engineering Principles', 'Long-Context Optimization', 'Tool Use & Function Calling'],
   },
   // 6: Anthropic AI Fluency
   {
