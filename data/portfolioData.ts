@@ -57,32 +57,17 @@ export const projects: Project[] = [
     sections: [
       {
         section_title: "Virtusa",
-        subtitle: "Software Developer Intern",
-        badge: "Mandate · Enterprise Software",
-        role: "Software Developer Intern",
+        subtitle: "Software Intern",
+        badge: "Internship",
+        role: "Software Intern",
         timeline: "Aug 2025 – Jun 2026",
         location: "Chennai, India",
-        body: "Contributed to backend and core software development at Virtusa as a Software Developer Intern, architecting scalable enterprise microservices, designing RESTful data contracts, and optimizing high-concurrency systems to ensure 99.9% operational reliability across production workflows.",
+        body: "Built full-stack features for a digital loan management web application, a project assigned by senior engineers, using Spring Boot, Maven, REST APIs and Angular. Integrated APIs, fixed bugs and improved workflows to support sprint delivery in an agile team.",
         responsibilities: [
-          "Engineered high-throughput backend services and RESTful APIs using Python and TypeScript adhering to clean architecture, decoupled domain patterns, and OpenAPI contracts.",
-          "Architected relational database schemas and optimized complex SQL queries in PostgreSQL, eliminating N+1 query bottlenecks and establishing strict transaction isolation.",
-          "Integrated generative AI pipelines, LLM orchestration via LangChain, and RAG retrieval architectures to automate enterprise analytical workflows.",
-          "Integrated CI/CD automated test workflows and Dockerized local development environments for predictable, zero-downtime production staging.",
-          "Participated in active debugging, structured peer code reviews, defect triaging, and system performance profiling to maintain high software reliability."
+          "Built full-stack features for a digital loan management web application, a project assigned by senior engineers, using Spring Boot, Maven, REST APIs and Angular.",
+          "Integrated APIs, fixed bugs and improved workflows to support sprint delivery in an agile team."
         ],
-        stack: [
-          "Software Development",
-          "Backend APIs",
-          "Full-Stack",
-          "Python",
-          "TypeScript",
-          "Databases & SQL",
-          "Git / GitHub",
-          "CI/CD",
-          "Docker",
-          "LLM Integration",
-          "RAG Systems"
-        ],
+        stack: ["Java", "Spring Boot", "Maven", "REST APIs", "Angular", "Agile"],
         image: null,
         video_url: null,
         mobile_video_url: null
@@ -99,76 +84,109 @@ export const projects: Project[] = [
       {
         section_title: "NexusAI",
         subtitle: "Corrective Multi-Agent RAG Engine",
-        tech: "LangGraph · Qdrant · FastAPI · Docker · Groq LPU",
+        tech: "LangGraph · Qdrant · FastAPI · Docker · Groq",
         live_url: "https://multi-agent-autonomous-rag-engine.onrender.com/",
         repo_url: "https://github.com/rahul-1909/NexusAI",
-        body: "An autonomous corrective multi-agent RAG engine that searches, evaluates document relevance, corrects hallucinations, and synthesizes grounded answers using dynamic LangGraph DAG workflows and hybrid vector search.\n\nKEY ARCHITECTURE & HIGHLIGHTS\n\n1. Autonomous multi-agent coordination with LangGraph DAG workflows and state persistence.\n2. Hybrid retrieval combining dense vector embeddings with sparse keyword search in Qdrant.\n3. Dynamic grading agents that evaluate retrieved document relevance before answering.\n4. Hallucination correction and fallback web search loop when knowledge confidence is low.\n5. Production-ready FastAPI microservice containerized with Docker and Groq LPU inference.",
+        body: "An agent graph that routes each query, grades the retrieved documents and checks the answer is grounded before returning it with citations.\n\nHIGHLIGHTS\n\n1. LangGraph router, grader, rewriter and answer agents.\n2. Qdrant vector search with FastEmbed embeddings on CPU.\n3. Rewrites weak queries and retries when retrieved documents are irrelevant.\n4. Dockerised FastAPI backend with Groq inference.",
         image: null,
         video_url: null,
         mobile_video_url: null
       },
       {
         section_title: "Faultline Simulator",
-        subtitle: "Distributed Systems Chaos & Event Simulator",
-        tech: "C++17 · Go · Python · React 18 · Redpanda / Kafka",
+        subtitle: "Deterministic Distributed Failure Simulator",
+        tech: "C++17 · Go · FastAPI · React 18 · Redpanda",
         live_url: "https://faultline-cvza.onrender.com/",
         repo_url: "https://github.com/rahul-1909/faultline-simulator",
-        body: "High-performance distributed systems chaos and discrete-event simulation engine modeling network partitions, node crashes, split-brain scenarios, and consensus failover with real-time telemetry.\n\nKEY ARCHITECTURE & HIGHLIGHTS\n\n1. High-throughput discrete-event simulation engine engineered in C++17 and Go.\n2. Models real-world network partitions, asymmetric latency spikes, packet loss, and node jitter.\n3. Simulates distributed consensus algorithms (Raft, Paxos) under active Byzantine faults.\n4. Real-time telemetry streaming via Redpanda / Kafka event pipelines into a React 18 dashboard.\n5. Automated resilience scoring and post-mortem failure analytics reports.",
-        image: null,
-        video_url: null,
-        mobile_video_url: null
-      },
-      {
-        section_title: "QueryAI",
-        subtitle: "Text-to-SQL Analytics Copilot",
-        tech: "Python · LangChain · Streamlit · Plotly · MySQL",
-        live_url: "https://nl2sql-analytics.streamlit.app/",
-        repo_url: "https://github.com/rahul-1909/Natural-Language-to-SQL-Converter",
-        body: "Enterprise-grade natural language analytics engine translating complex conversational queries and Groq Whisper voice dictation into optimized SQL with schema-aware validation and auto-generated Plotly visualizations.\n\nKEY ARCHITECTURE & HIGHLIGHTS\n\n1. Voice-enabled natural language to SQL translation powered by Groq Whisper and LLM reasoning.\n2. Dynamic schema introspection and foreign-key graph traversal for complex multi-table JOINs.\n3. Automated SQL security sandbox preventing destructive queries and enforcing injection guards.\n4. Interactive data visualization engine generating dynamic Plotly charts from query result sets.\n5. Conversational memory and interactive query refinement for iterative analytical exploration.",
-        image: null,
-        video_url: null,
-        mobile_video_url: null
-      },
-      {
-        section_title: "ConvoLens AI",
-        subtitle: "Voice & Chat Agent QA & Root-Cause Discovery",
-        tech: "Python 3.11 · FastAPI · Pydantic v2 · HDBSCAN · LLM-as-a-Judge",
-        live_url: "https://convolens-ai-qa-phi.vercel.app/",
-        repo_url: "https://github.com/rahul-1909/convolens-ai-qa",
-        body: "Automated QA and observability platform for conversational AI. Evaluates thousands of transcripts with multi-dimensional rubrics, HDBSCAN topic clustering, and unsupervised root-cause failure discovery.\n\nKEY ARCHITECTURE & HIGHLIGHTS\n\n1. Multi-dimensional evaluation rubrics (coherence, politeness, goal completion, policy compliance).\n2. LLM-as-a-Judge scoring engine with structured Pydantic v2 validation and confidence scoring.\n3. HDBSCAN unsupervised clustering to automatically identify emerging failure topics across conversations.\n4. Automated Root Cause Analysis (RCA) generating actionable developer remediation summaries.\n5. High-concurrency FastAPI async processing pipeline with interactive analytics dashboards.",
-        image: null,
-        video_url: null,
-        mobile_video_url: null
-      },
-      {
-        section_title: "Radar-AI",
-        subtitle: "Autonomous AI Quality & Release Intelligence Platform",
-        tech: "Next.js 16 · Selenium Chromium · Newman · LangGraph",
-        live_url: "https://github.com/rahul-1909/Radar-AI",
-        repo_url: "https://github.com/rahul-1909/Radar-AI",
-        body: "Autonomous AI testing platform orchestrating dynamic test plans across web, API, and UI layers with self-healing selectors, parallel test execution, and generative release risk analysis.\n\nKEY ARCHITECTURE & HIGHLIGHTS\n\n1. Autonomous test generation converting user stories and OpenAPI specs into executable test suites.\n2. Self-healing DOM selectors powered by AI vision and heuristic element matching.\n3. Distributed test runner orchestrating headless Chromium and Newman API collections in parallel.\n4. Predictive release risk scoring evaluating regression probability before production deployments.\n5. Comprehensive visual regression detection and automated flaky test quarantining.",
+        body: "A discrete-event simulator that reproduces distributed system failures from a fixed seed.\n\nHIGHLIGHTS\n\n1. C++17 engine with a virtual clock for repeatable runs.\n2. Models node crashes, full queues, network partitions, packet loss and retry storms.\n3. Go orchestrator, Python analytics service and React dashboard.\n4. Docker Compose stack with Redpanda, Prometheus and Grafana.",
         image: null,
         video_url: null,
         mobile_video_url: null
       },
       {
         section_title: "Star Finance",
-        subtitle: "Gold & Silver Loan Management System",
-        tech: "Java 17 · Spring Boot 3.5 · Angular 20 · MySQL 9.1 · Tailwind CSS",
+        subtitle: "Gold Loan Management System",
+        tech: "Java 17 · Spring Boot · Angular 20 · MySQL · Tailwind CSS",
         live_url: "https://github.com/rahul-1909/gold-lending-platform",
         repo_url: "https://github.com/rahul-1909/gold-lending-platform",
-        body: "Enterprise lending platform managing gold and silver collateralized loans, automated interest schedules, pledge inventory valuations, multi-factor authentication, and audited repayment tracking.\n\nKEY ARCHITECTURE & HIGHLIGHTS\n\n1. Robust domain-driven banking architecture built on Java 17 and Spring Boot 3.5.\n2. Real-time collateral appraisal engine computing LTV (Loan-to-Value) against live market bullion rates.\n3. Automated interest compounding, overdue grace periods, and amortization schedule calculators.\n4. Secure role-based access control (RBAC), multi-factor authentication, and immutable audit logs.\n5. Modern, responsive Angular 20 SPA styled with Tailwind CSS for high-volume cashier operations.",
+        body: "A full-stack loan application covering KYC, gold valuation, loan offers, disbursement and closure.\n\nHIGHLIGHTS\n\n1. 27 REST endpoints secured with JWT for three roles.\n2. 7-table MySQL schema and 42 JUnit tests.\n3. Separate customer and staff portals.\n4. BCrypt password hashing, OAuth2 login support and consistent error handling.",
+        image: null,
+        video_url: null,
+        mobile_video_url: null
+      },
+      {
+        section_title: "AgentAssure",
+        subtitle: "Regression Testing for AI Agents",
+        tech: "Python · FastAPI · SQLAlchemy · React",
+        live_url: "https://agentassure.onrender.com/",
+        repo_url: "https://github.com/rahul-1909/agentassure",
+        body: "Turns reviewer-confirmed failures of voice and chat agents into regression tests and blocks releases that fall below quality thresholds.\n\nHIGHLIGHTS\n\n1. PII masking with a 90-day purge.\n2. Risk-based sampling and reviewer calibration.\n3. Persona simulator for stress testing.\n4. 70+ pytest tests with an 85% coverage gate in GitHub Actions.",
+        image: null,
+        video_url: null,
+        mobile_video_url: null
+      },
+      {
+        section_title: "RAG Under Rate Limits",
+        subtitle: "LLM Pipeline Benchmarks",
+        tech: "Python · Groq · Streamlit",
+        live_url: "https://github.com/rahul-1909/llm-pipeline-under-rate-limits",
+        repo_url: "https://github.com/rahul-1909/llm-pipeline-under-rate-limits",
+        body: "A retrieval pipeline measured and hardened under strict LLM rate limits.\n\nHIGHLIGHTS\n\n1. Verifies citations before output and refuses early when evidence is weak.\n2. 59% fewer prompt tokens at the same correct-and-cited score on 20 questions.\n3. Traced a 12.7 s delay to silent SDK retries when model latency was about 438 ms.\n4. Calibrated stand-in server for burst and overload tests.",
+        image: null,
+        video_url: null,
+        mobile_video_url: null
+      },
+      {
+        section_title: "PayNudge",
+        subtitle: "Invoicing over MCP",
+        tech: "TypeScript · Next.js · Supabase",
+        live_url: "https://paynudge-mcp.vercel.app",
+        repo_url: "https://github.com/rahul-1909/paynudge-mcp",
+        body: "Invoicing and payment follow-up that Claude or ChatGPT can operate through a stateless MCP server.\n\nHIGHLIGHTS\n\n1. 7 MCP tools to create, track and follow up on invoices.\n2. Supabase row-level security.\n3. Public invoice pages with UPI QR codes.\n4. Daily cron job that flags overdue invoices and emails reminders.",
+        image: null,
+        video_url: null,
+        mobile_video_url: null
+      },
+      {
+        section_title: "QueryAI",
+        subtitle: "Text-to-SQL Analytics Assistant",
+        tech: "Python · LangChain · Streamlit · Plotly · MySQL",
+        live_url: "https://nl2sql-analytics.streamlit.app/",
+        repo_url: "https://github.com/rahul-1909/Natural-Language-to-SQL-Converter",
+        body: "Turns plain English or spoken questions into SQL, runs them and charts the results.\n\nHIGHLIGHTS\n\n1. Voice input with Groq Whisper.\n2. Reads the database schema before writing SQL.\n3. Works with sample data, uploaded CSV or SQLite files and MySQL.\n4. Plotly bar and pie charts.",
+        image: null,
+        video_url: null,
+        mobile_video_url: null
+      },
+      {
+        section_title: "ConvoLens AI",
+        subtitle: "Voice and Chat Agent QA",
+        tech: "Python · FastAPI · Pydantic v2 · HDBSCAN",
+        live_url: "https://convolens-ai-qa-phi.vercel.app/",
+        repo_url: "https://github.com/rahul-1909/convolens-ai-qa",
+        body: "Evaluates conversation transcripts, attributes each failure to a system layer and groups recurring patterns.\n\nHIGHLIGHTS\n\n1. Rule-based detectors plus an LLM judge.\n2. PII masking before any LLM call.\n3. Root-cause attribution across 7 layers.\n4. HDBSCAN clustering of recurring failures.",
+        image: null,
+        video_url: null,
+        mobile_video_url: null
+      },
+      {
+        section_title: "Radar-AI",
+        subtitle: "Release Quality Checks",
+        tech: "Next.js 16 · LangGraph · Selenium · Newman",
+        live_url: "https://github.com/rahul-1909/Radar-AI",
+        repo_url: "https://github.com/rahul-1909/Radar-AI",
+        body: "Point it at a web app and it crawls, tests and returns an approve or block verdict for a release.\n\nHIGHLIGHTS\n\n1. Crawls up to 20 public routes.\n2. Browser checks with Selenium and API checks with Newman.\n3. TLS and security header audit.\n4. Fixed weighted risk score.",
         image: null,
         video_url: null,
         mobile_video_url: null
       },
       {
         section_title: "Explore All Repositories",
-        subtitle: "22+ Open-Source Projects & Research Systems",
-        tech: "GitHub · Open Source · CI/CD · Microservices",
+        subtitle: "20+ Public Repositories",
+        tech: "GitHub · Open Source",
         live_url: "https://github.com/rahul-1909?tab=repositories",
         repo_url: "https://github.com/rahul-1909?tab=repositories",
-        body: "Explore Rahul Teja's complete open-source engineering portfolio across 22+ GitHub repositories, spanning generative AI multi-agent workflows, low-latency microservices, distributed consensus simulators, enterprise banking platforms, and autonomous test engines.\n\nFEATURED REPOSITORIES & SYSTEMS\n\n1. Multi-Agent AI & Corrective RAG Systems (LangGraph, Qdrant, Groq LPU).\n2. High-Performance Distributed Systems & Chaos Simulators (C++17, Go, Kafka).\n3. Enterprise Full-Stack Microservices (Java 17, Spring Boot, Angular, FastAPI).\n4. Voice Dictation & Text-to-SQL Copilots with Automated Sandboxing.\n5. Click anywhere on this card to open all repositories on GitHub.",
+        body: "All of Rahul Teja's public repositories: RAG and agent systems, a failure simulator, a loan management application and more.\n\nClick anywhere on this card to open GitHub.",
         image: null,
         video_url: null,
         mobile_video_url: null
@@ -183,22 +201,22 @@ export const projects: Project[] = [
     thumbnail: "/images/projet01.f4282e02.png",
     sections: [
       {
-        section_title: "Core Languages & Systems",
-        body: "Python, TypeScript, Java 17, Go Lang, SQL, Spring Boot 3.5, FastAPI, LangGraph, Qdrant, RAG, PostgreSQL, MySQL 9, Docker, AWS, Azure.",
+        section_title: "Languages & Backend",
+        body: "Java, Python, SQL, TypeScript, C++, Go, Spring Boot, FastAPI, REST APIs.",
         image: null,
         video_url: null,
         mobile_video_url: null
       },
       {
-        section_title: "AI Architecture & Infrastructure",
-        body: "PyTorch, LangChain, Redis, Kubernetes, Apache Kafka, C++ 17, Next.js, React, Linux, Git, Hugging Face, MongoDB, GraphQL, NGINX, GitHub Actions.",
+        section_title: "AI & Data",
+        body: "RAG, LangGraph, LangChain, Qdrant, Hugging Face, MySQL, PostgreSQL.",
         image: null,
         video_url: null,
         mobile_video_url: null
       },
       {
-        section_title: "Data Engineering & Tooling",
-        body: "Google Cloud, Ollama, Snowflake, Pinecone, Postman, Tailwind CSS, Vite.",
+        section_title: "Frontend & Tooling",
+        body: "Angular, React, Next.js, Tailwind CSS, Docker, Git, GitHub Actions, AWS, Azure.",
         image: null,
         video_url: null,
         mobile_video_url: null
@@ -217,7 +235,7 @@ export const projects: Project[] = [
         subtitle: "Microsoft · AI / ML · Credential 01",
         badge: "Credential 01",
         role: "Microsoft",
-        timeline: "Permanent Record",
+        timeline: "2026",
         tech: "MLOps · Azure ML · Model Deployment · CI/CD Pipelines · Monitoring",
         live_url: "https://learn.microsoft.com/en-us/users/rahulteja-1992/credentials/351c672de3dd3551",
         repo_url: "https://learn.microsoft.com/en-us/users/rahulteja-1992/credentials/351c672de3dd3551",
@@ -231,7 +249,7 @@ export const projects: Project[] = [
         subtitle: "Microsoft · Data & SQL · Credential 02",
         badge: "Credential 02",
         role: "Microsoft",
-        timeline: "Permanent Record",
+        timeline: "2026",
         tech: "SQL AI · Vector Search · Data Pipelines · T-SQL · Semantic Indexing",
         live_url: "https://learn.microsoft.com/en-us/users/rahulteja-1992/credentials/b7191aaf49134fc8",
         repo_url: "https://learn.microsoft.com/en-us/users/rahulteja-1992/credentials/b7191aaf49134fc8",
@@ -245,7 +263,7 @@ export const projects: Project[] = [
         subtitle: "Microsoft · Cloud · Credential 03",
         badge: "Credential 03",
         role: "Microsoft",
-        timeline: "Permanent Record",
+        timeline: "2024",
         tech: "Azure Data · Cosmos DB · Relational SQL · Data Warehousing · ETL / ELT",
         live_url: "https://learn.microsoft.com/en-us/users/rahulteja-1992/credentials/fedb73dcfca7e3e0",
         repo_url: "https://learn.microsoft.com/en-us/users/rahulteja-1992/credentials/fedb73dcfca7e3e0",
@@ -277,7 +295,7 @@ export const projects: Project[] = [
         tech: "AWS Cloud · Core Services · IAM & Security · High Availability · Cloud Architecture",
         live_url: "https://aws.amazon.com/verification",
         repo_url: "https://aws.amazon.com/verification",
-        body: "Validates overall understanding of AWS Cloud infrastructure, security architecture, core services (EC2, S3, IAM, VPC), and enterprise cloud migration strategies.\n\nVALIDATED CAPABILITIES\n\n1. Comprehensive mastery of AWS core computing, storage, and networking.\n2. Zero-trust security paradigms, IAM role policies, and encryption compliance.\n3. Fault-tolerant multi-AZ high availability and disaster recovery patterns.\n4. Well-Architected Framework design principles and cost optimization.",
+        body: "Validates overall understanding of AWS Cloud infrastructure, security architecture, core services (EC2, S3, IAM, VPC), and enterprise cloud migration strategies.\n\nVALIDATED CAPABILITIES\n\n1. AWS core compute, storage and networking services.\n2. Zero-trust security paradigms, IAM role policies, and encryption compliance.\n3. Fault-tolerant multi-AZ high availability and disaster recovery patterns.\n4. Well-Architected Framework design principles and cost optimization.",
         image: "/certificates/cert_aws_practitioner_master.png",
         video_url: null,
         mobile_video_url: null
@@ -287,11 +305,11 @@ export const projects: Project[] = [
         subtitle: "Anthropic · LLM & Prompting · Credential 06",
         badge: "Credential 06",
         role: "Anthropic",
-        timeline: "Permanent Record",
-        tech: "Claude 3.5 · Prompt Engineering · Context Windows · Function Calling · LLM Reasoning",
+        timeline: "2026",
+        tech: "Claude · Prompt Engineering · Context Windows · Function Calling · LLM Reasoning",
         live_url: "https://verify.skilljar.com/c/dsermfpyca5o",
         repo_url: "https://verify.skilljar.com/c/dsermfpyca5o",
-        body: "In-depth certification covering Claude model architecture, multi-modal reasoning, prompt engineering principles, long-context window optimization, and structured output generation.\n\nVALIDATED CAPABILITIES\n\n1. Advanced Claude 3.5 Sonnet / Opus reasoning patterns and system design.\n2. Chain-of-Thought (CoT) and few-shot prompt optimization methodologies.\n3. 200k+ token context window exploitation and needle-in-a-haystack retrieval.\n4. Strict structured JSON output schemas, tool use, and function calling.",
+        body: "Anthropic course covering Claude capabilities, prompt engineering principles, long-context window optimization, and structured output generation.\n\nVALIDATED CAPABILITIES\n\n1. Using Claude for everyday work.\n2. Chain-of-Thought (CoT) and few-shot prompt optimization methodologies.\n3. 200k+ token context window exploitation and needle-in-a-haystack retrieval.\n4. Strict structured JSON output schemas, tool use, and function calling.",
         image: "/certificates/cert_anthropic_claude_101.png",
         video_url: null,
         mobile_video_url: null
@@ -301,11 +319,11 @@ export const projects: Project[] = [
         subtitle: "Anthropic · LLM & Prompting · Credential 07",
         badge: "Credential 07",
         role: "Anthropic",
-        timeline: "Permanent Record",
+        timeline: "Completed",
         tech: "Frontier Models · Agentic Systems · AI Safety · Model Evaluation · Autonomous Workflows",
         live_url: "https://verify.skilljar.com/c/g59ydrrtrryt",
         repo_url: "https://verify.skilljar.com/c/g59ydrrtrryt",
-        body: "Foundational mastery in frontier AI models, evaluation frameworks, autonomous agentic workflows, prompt alignment, and ethical AI deployment best practices.\n\nVALIDATED CAPABILITIES\n\n1. Frontier model paradigms, latent capabilities, and architectural limits.\n2. Autonomous agentic systems, tool loops, and human-in-the-loop controls.\n3. Rigorous model evaluation rubrics, benchmark interpretation, and QA.\n4. AI safety guardrails, red-teaming methodologies, and alignment protocols.",
+        body: "Introduction to frontier AI models, evaluation frameworks, autonomous agentic workflows, prompt alignment, and ethical AI deployment best practices.\n\nVALIDATED CAPABILITIES\n\n1. Frontier model paradigms, latent capabilities, and architectural limits.\n2. Autonomous agentic systems, tool loops, and human-in-the-loop controls.\n3. Rigorous model evaluation rubrics, benchmark interpretation, and QA.\n4. AI safety guardrails, red-teaming methodologies, and alignment protocols.",
         image: "/certificates/cert_anthropic_ai_fluency.png",
         video_url: null,
         mobile_video_url: null
@@ -316,19 +334,12 @@ export const projects: Project[] = [
 
 export const aboutData: AboutData = {
   "intro": [
-    "AI Engineer dedicated to architecting scalable foundation model systems, autonomous multi-agent frameworks, and high-performance inference engines.",
-    "Driven by the intersection of rigorous machine learning theory, distributed systems engineering, and crafting software that thinks, reasons, and executes at scale."
+    "Software engineer and AI developer building RAG pipelines, agent workflows and full-stack applications."
   ],
-  "recognitionsTitle": "Milestones & Achievements:",
-  "recognitions": [
-    "Production LLM Queries Handled (100M+)",
-    "Open-Source GitHub Stars (5,000+)",
-    "Inference Latency Reduction (-60%)",
-    "GPU Compute Efficiency (94%)",
-    "Published Research & Technical Papers (8)"
-  ],
+  "recognitionsTitle": "Milestones:",
+  "recognitions": [],
   "final": [
-    "Available for high-impact AI engineering roles, technical advisory, and foundation model infrastructure initiatives worldwide."
+    "Open to full-time software and AI engineering roles."
   ],
   "credits": [
     "Designed and engineered for Rahul Teja."
