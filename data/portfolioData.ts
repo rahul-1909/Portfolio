@@ -148,6 +148,17 @@ export const projects: Project[] = [
         mobile_video_url: null
       },
       {
+        section_title: "Splitboard",
+        subtitle: "Shared House Bill Splitter",
+        tech: "TypeScript · React · Hono · Cloudflare Workers · D1",
+        live_url: "https://splitboard.nrahulteja19.workers.dev",
+        repo_url: "https://github.com/rahul-1909/shared-home-bill-splitter/tree/live-ui",
+        body: "Splits house bills between the people in a home and tracks who still owes what.\n\nHIGHLIGHTS\n\n1. Money stored as whole cents so shares always add up to the bill.\n2. Idempotency keys so a retried payment is not recorded twice.\n3. Atomic update stops two requests from paying the same share.\n4. Bill and shares saved together in one database batch.",
+        image: null,
+        video_url: null,
+        mobile_video_url: null
+      },
+      {
         section_title: "QueryAI",
         subtitle: "Text-to-SQL Analytics Assistant",
         tech: "Python · LangChain · Streamlit · Plotly · MySQL",
