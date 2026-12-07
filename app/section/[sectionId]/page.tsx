@@ -296,10 +296,10 @@ export default function SectionPage() {
         <p className="text-[2.2rem] font-normal text-grey leading-none m-0 tracking-tight mt-[0.4rem]">
           {project.id === 'experience' && showInfo
             ? activeDescTab === 0
-              ? 'Mandate & Overview'
+              ? 'Overview'
               : activeDescTab === 1
               ? 'Core Responsibilities'
-              : 'Verified Production Stack'
+              : 'Tech Stack'
             : project.id === 'projects' || project.id === 'skills' || project.id === 'certifications'
             ? project.sections[activeSectionIndex]?.section_title || project.sections[0]?.section_title
             : project.date}
@@ -405,10 +405,10 @@ export default function SectionPage() {
                 >
                   {project.id === 'experience' && showInfo
                     ? activeDescTab === 0
-                      ? 'Mandate & Overview'
+                      ? 'Overview'
                       : activeDescTab === 1
                       ? 'Core Responsibilities'
-                      : 'Verified Production Stack'
+                      : 'Tech Stack'
                     : project.id === 'projects' || project.id === 'skills' || project.id === 'certifications'
                     ? project.sections[activeSectionIndex]?.section_title || project.sections[0]?.section_title
                     : project.date}
@@ -571,12 +571,12 @@ export default function SectionPage() {
                             Virtusa
                           </h2>
                           <span className="text-[1.3rem] font-mono uppercase tracking-wider text-white/50 block mt-[0.6rem]">
-                            Enterprise Software
+                            Software Internship
                           </span>
                         </div>
                       </div>
                       <span className="text-[1.2rem] font-mono uppercase tracking-wider px-[1.4rem] py-[0.6rem] rounded-full bg-white/10 text-white/70 font-medium max-phone:hidden">
-                        ENTERPRISE SOFTWARE
+                        INTERNSHIP
                       </span>
                     </div>
 
@@ -586,10 +586,10 @@ export default function SectionPage() {
                         Role
                       </span>
                       <h3 className="text-[3.6rem] max-phone:text-[2.6rem] font-bold text-white tracking-tight leading-tight">
-                        Software Developer Intern
+                        Software Intern
                       </h3>
                       <p className="text-[1.6rem] max-phone:text-[1.4rem] text-white/60 mt-[1rem] line-clamp-2 max-w-[54rem]">
-                        Backend application services, RESTful API data contracts & high-reliability enterprise systems.
+                        Full-stack features with Spring Boot, REST APIs and Angular.
                       </p>
                     </div>
 
